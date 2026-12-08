@@ -45,5 +45,5 @@ Kalau bisa, buat report sebagai file Word (.docx). Kalau bisa juga, buat salinan
 
 ---
 
-IntroSkripsi oleh Mamluatul Hani'ah · YouTube & IG: @mamluatul.haniah · [link repo GitHub]
+IntroSkripsi oleh Mamluatul Hani'ah · YouTube & IG: @mamluatul.haniah · https://github.com/mamluatulhani/repo-introskripsi
 Lisensi CC BY-NC 4.0: boleh dipakai dan diubah dengan menyebut sumber, tidak boleh dijual.

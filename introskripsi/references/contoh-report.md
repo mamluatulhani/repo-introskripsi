@@ -160,4 +160,4 @@ Sisanya: 2 kalimat >40 kata, 1 kalimat definisi ("Parkir merupakan …"), 3 para
 
 *Report ini membantu persiapan bimbingan, bukan pengganti dosen pembimbingmu.*
 
-IntroSkripsi oleh Mamluatul Hani'ah · YouTube & IG: @mamluatul.haniah · [link repo GitHub]
+IntroSkripsi oleh Mamluatul Hani'ah · YouTube & IG: @mamluatul.haniah · https://github.com/mamluatulhani/repo-introskripsi

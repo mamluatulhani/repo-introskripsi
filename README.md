@@ -95,4 +95,4 @@ Skor bisa sedikit berbeda setiap kali dijalankan. Selisih sampai ±5 masih wajar
 
 **IntroSkripsi** oleh **Mamluatul Hani'ah**, dosen informatika
 YouTube & Instagram: **@mamluatul.haniah**
-[link repo GitHub]
+https://github.com/mamluatulhani/repo-introskripsi

@@ -25,7 +25,7 @@ try:
 except ImportError:
     sys.exit("python-docx belum terpasang. Jalankan: pip install python-docx")
 
-ATRIBUSI = "IntroSkripsi oleh Mamluatul Hani'ah · YouTube & IG: @mamluatul.haniah · [link repo GitHub]"
+ATRIBUSI = "IntroSkripsi oleh Mamluatul Hani'ah · YouTube & IG: @mamluatul.haniah · https://github.com/mamluatulhani/repo-introskripsi"
 
 
 def isi_inline(par, teks):
