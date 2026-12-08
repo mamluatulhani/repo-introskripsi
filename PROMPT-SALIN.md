@@ -35,10 +35,10 @@ ISI REPORT (berurutan, bahasa Indonesia)
 7. Cek alur, termasuk contoh kalimat jembatan.
 8. Tabel cek rujukan: ada di daftar pustaka? ditemukan? sumber mendukung kalimat saya?
 9. Cek tabel studi literatur (atau saran membuatnya).
-10. Cek bahasa: ±10 kalimat paling bermasalah (asli → masalah → revisi).
+10. Cek bahasa: ±10 kalimat paling bermasalah (asli → masalah → revisi). WAJIB tandai setiap diksi khas tulisan AI yang tidak cocok untuk tulisan ilmiah, beserta kata penggantinya: kiasan perang/megah ("dipersenjatai", "garda terdepan"), personifikasi (sistem/lembaga yang "mengawal", "berjuang"), kolokasi janggal (produk "diserap"), dan bahasa promosi ("kelas dunia", "mutakhir").
 11. Cek klaim: klaim tanpa bukti, generalisasi, overclaim, beserta versi yang lebih hati-hati.
 12. Versi gabungan saran perbaikan (A→B→C) dengan label "Draf saran untuk dibawa bimbingan, bukan naskah final", plus daftar semua tanda kurung yang wajib saya isi.
-13. Tiga prioritas perbaikan, 2–3 pertanyaan yang mungkin ditanya dosen/penguji, dan checklist sebelum bimbingan.
+13. Tiga prioritas perbaikan; poin-poin yang perlu ditambahkan supaya latar belakang lebih baik (dikelompokkan per A/B/C, berupa saran topik/isi yang belum dibahas, bukan kalimat jadi, dan tidak menyebut rujukan yang tidak ditemukan); 2–3 pertanyaan yang mungkin ditanya dosen/penguji; checklist sebelum bimbingan.
 
 Kalau bisa, buat report sebagai file Word (.docx). Kalau bisa juga, buat salinan file saya dengan komentar singkat di margin bergaya dosen ("rujukan?", "terus kenapa?", "hubungannya dengan paragraf sebelumnya apa?") tanpa mengubah teks saya. Tutup report dengan kalimat: "Report ini membantu persiapan bimbingan, bukan pengganti dosen pembimbingmu."
 ```
