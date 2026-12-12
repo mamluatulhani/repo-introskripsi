@@ -57,6 +57,13 @@ Catatan: fitur yang bergantung pada skrip, yaitu **komentar di margin Word dan r
 1. Unggah file Word-mu.
 2. Salin isi prompt di [`PROMPT-SALIN.md`](PROMPT-SALIN.md), tempel, lalu kirim.
 
+### Cara update ke versi terbaru
+- **Claude:** buka **Plugins**, cari `introskripsi` di **Your plugins**, klik **"..." → Delete**. Lalu unduh `introskripsi.zip` terbaru dari repo ini, unggah lagi lewat **Add → Upload plugin**, dan buka chat baru.
+- **Claude Code:** ganti folder `introskripsi/` di `~/.claude/skills/` dengan folder terbaru dari repo ini, lalu buka sesi baru.
+- **Versi salin-prompt:** salin ulang prompt dari [`PROMPT-SALIN.md`](PROMPT-SALIN.md).
+
+Yang terhapus hanya skill di Claude, file Word dan report-mu tidak terpengaruh. Untuk memastikan versinya sudah baru, cek `contoh/draft-lemah.docx`: report-nya harus memuat kalimat "Latar belakang skripsi idealnya 6–8 paragraf". Panduan resmi menghapus dan mengunggah skill: [Use Skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
 ### Tabel studi literatur (opsional, tapi sangat disarankan)
 Kalau kamu melampirkan tabel studi literatur, IntroSkripsi akan mencocokkan angka di latar belakangmu dengan tabel itu dan mengecek apakah kalimat gap-mu sesuai dengan kolom keterbatasan. Templatenya ada di folder [`template/`](template/).
 
