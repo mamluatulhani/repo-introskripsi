@@ -35,11 +35,15 @@ Contoh hasilnya ada di folder [`contoh/`](contoh/). Buka `report-draft-lemah.doc
 
 ### A. Di Claude (web, desktop, atau aplikasi)
 1. Unduh `introskripsi.zip` dari repo ini.
-2. Di Claude, buka **Settings → Capabilities → Skills**, lalu unggah `introskripsi.zip`. Pastikan fitur *code execution / file creation* aktif.
-3. Buka chat baru, lampirkan file Word latar belakangmu, lalu tulis misalnya: *"Tolong cek latar belakang skripsi saya, sudah layak dibawa bimbingan belum?"*
-4. Tunggu sampai kedua file selesai dibuat, lalu unduh.
+2. Di Claude, buka **Settings → Capabilities**, lalu aktifkan **Code execution and file creation** (di sebagian tampilan namanya *Create and edit files*).
+3. Klik **Plugins** di sidebar, atau buka [claude.ai/plugins](https://claude.ai/plugins).
+4. Klik **Add → Upload plugin**, lalu pilih `introskripsi.zip`. Kalau berhasil, `introskripsi` muncul di **Your plugins**.
+5. Buka chat baru, lampirkan file Word latar belakangmu, lalu tulis misalnya: *"Tolong cek latar belakang skripsi saya, sudah layak dibawa bimbingan belum?"*
+6. Tunggu sampai kedua file selesai dibuat, lalu unduh.
 
-> Nama menu bisa berubah sewaktu-waktu. Kalau tidak ketemu, cari "Skills" di pengaturan.
+> Kalau di sidebar-mu masih ada **Customize** (tampilan lama): buka **Customize → Skills → + → Create skill → Upload a skill**, lalu pilih `introskripsi.zip`.
+>
+> Nama menu bisa berubah sewaktu-waktu. Panduan resmi terbaru: [Use Skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
 ### B. Di Claude Code
 1. Salin folder `introskripsi/` ke `~/.claude/skills/` (macOS/Linux) atau `%USERPROFILE%\.claude\skills\` (Windows).
@@ -62,7 +66,7 @@ Lakukan sekali setelah memasang skill, sebelum memakainya untuk drafmu sendiri.
 
 1. **Cek skill terpasang.**
    - Di Claude Code: ketik `/` dan pastikan `introskripsi` muncul.
-   - Di Claude: pastikan IntroSkripsi ada di daftar Skills dan dalam keadaan aktif.
+   - Di Claude: buka **Plugins** dan pastikan `introskripsi` ada di **Your plugins** dan dalam keadaan aktif.
 2. **Uji dengan draf lemah.** Lampirkan `contoh/draft-lemah.docx`, lalu minta *"Tolong cek latar belakang skripsi saya."* Hasil yang benar:
    - [ ] Keluar **2 file**: `report-draft-lemah.docx` dan `draft-lemah-dikomentari.docx`
    - [ ] Skor sekitar **20–35**, status **Revisi besar**
