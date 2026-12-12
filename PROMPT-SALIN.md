@@ -28,7 +28,7 @@ SKOR (total 100)
 Status: ≥80 Siap dibawa bimbingan, 60–79 Revisi kecil, <60 Revisi besar.
 
 ISI REPORT (berurutan, bahasa Indonesia)
-1. Ringkasan: skor, status, satu kalimat alasan, tabel skor per bagian.
+1. Ringkasan: skor, status, satu kalimat alasan, tabel skor per bagian, dan kalimat "Latar belakang skripsi idealnya 6–8 paragraf; drafmu baru N paragraf."
 2. Peta A–B–C: label tiap paragraf (A, B, C, atau ?).
 3–5. Cek bagian A, B, C beserta kutipan kalimat saya.
 6. Saran perbaikan per paragraf: Asli → Yang kurang → Saran perbaikan (paragraf saya yang diperbaiki, bukan tulisan baru, dengan tanda kurung untuk data yang belum ada).
@@ -37,8 +37,8 @@ ISI REPORT (berurutan, bahasa Indonesia)
 9. Cek tabel studi literatur (atau saran membuatnya).
 10. Cek bahasa: ±10 kalimat paling bermasalah (asli → masalah → revisi). WAJIB tandai setiap diksi khas tulisan AI yang tidak cocok untuk tulisan ilmiah, beserta kata penggantinya: kiasan perang/megah ("dipersenjatai", "garda terdepan"), personifikasi (sistem/lembaga yang "mengawal", "berjuang"), kolokasi janggal (produk "diserap"), dan bahasa promosi ("kelas dunia", "mutakhir").
 11. Cek klaim: klaim tanpa bukti, generalisasi, overclaim, beserta versi yang lebih hati-hati.
-12. Versi gabungan saran perbaikan (A→B→C) dengan label "Draf saran untuk dibawa bimbingan, bukan naskah final", plus daftar semua tanda kurung yang wajib saya isi.
-13. Tiga prioritas perbaikan; poin-poin yang perlu ditambahkan supaya latar belakang lebih baik (dikelompokkan per A/B/C, berupa saran topik/isi yang belum dibahas, bukan kalimat jadi, dan tidak menyebut rujukan yang tidak ditemukan); 2–3 pertanyaan yang mungkin ditanya dosen/penguji; checklist sebelum bimbingan.
+12. Versi gabungan saran perbaikan (A→B→C) dengan label "Draf saran untuk dibawa bimbingan, bukan naskah final", plus daftar semua tanda kurung yang wajib saya isi. Hanya perbaiki paragraf yang sudah saya tulis. Kalau kurang dari 6 paragraf, katakan versi ini belum lengkap dan arahkan ke rencana paragraf di nomor 13.
+13. Tiga prioritas perbaikan; rencana paragraf berupa tabel 6–8 baris (No, Bagian, Yang dibahas, Status), urut A→B→C dengan B paling banyak, Status diisi "sudah ada: P#" atau "belum ada, perlu ditulis", berupa arahan topik dan bukan kalimat jadi, tanpa data karangan dan tanpa menyebut rujukan yang tidak ditemukan atau tidak bisa dicek; 2–3 pertanyaan yang mungkin ditanya dosen/penguji; checklist sebelum bimbingan.
 
 Kalau bisa, buat report sebagai file Word (.docx). Kalau bisa juga, buat salinan file saya dengan komentar singkat di margin bergaya dosen ("rujukan?", "terus kenapa?", "hubungannya dengan paragraf sebelumnya apa?") tanpa mengubah teks saya. Tutup report dengan kalimat: "Report ini membantu persiapan bimbingan, bukan pengganti dosen pembimbingmu."
 ```

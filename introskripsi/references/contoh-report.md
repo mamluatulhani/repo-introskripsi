@@ -14,6 +14,8 @@ Tanggal review: 7 Desember 2026 · Bagian yang direview: 1.1 Latar Belakang (P1�
 
 **Skor: 45/100 — Revisi besar.** Masalahnya sudah terlihat, tapi penelitian terdahulu masih berupa daftar nama tanpa angka dan tanpa kalimat gap, sehingga metode di P4 belum punya alasan yang kuat.
 
+Latar belakang skripsi idealnya 6–8 paragraf; drafmu baru 4 paragraf. Paragraf yang perlu ditambahkan ada di bagian 13.
+
 | Bagian | Skor | Catatan singkat |
 |---|---|---|
 | A Masalah | 11/20 | ada observasi lapangan, belum ada angka & rujukan |
@@ -122,7 +124,7 @@ Sisanya: 2 kalimat >40 kata, 1 kalimat definisi ("Parkir merupakan …"), 3 para
 
 ## 12. Versi gabungan saran perbaikan
 
-**Draf saran untuk dibawa bimbingan, bukan naskah final.**
+**Draf saran untuk dibawa bimbingan, bukan naskah final.** Versi ini belum lengkap karena hanya memperbaiki paragraf yang sudah kamu tulis. Paragraf yang masih kurang ada di rencana paragraf bagian 13.
 
 > (P1–P4 hasil perbaikan disusun A → B → C dengan kalimat jembatan. Tidak ada angka, rujukan, atau klaim baru. Semua tanda kurung tetap.)
 
@@ -142,10 +144,19 @@ Sisanya: 2 kalimat >40 kata, 1 kalimat definisi ("Parkir merupakan …"), 3 para
 2. Hubungkan pilihan metode di P4 dengan gap tersebut.
 3. Beri angka dan rujukan untuk masalah di P1–P2, lalu pindahkan pembahasan sensor dari P2 ke P3.
 
-**Poin yang perlu ditambahkan supaya latar belakang lebih baik:**
-- *A Masalah:* konteks luas berupa data jumlah kendaraan atau kepadatan parkir di tingkat kota/nasional, lalu data kampus (kapasitas slot, jam penuh, lama mencari parkir), dan alasan kenapa fasilitas yang ada belum cukup.
-- *B Penelitian terdahulu:* bahas pendekatan deteksi dan pendekatan prediksi di paragraf terpisah. Tiap penelitian disertai metode, angka hasil, dan kekurangannya. Tambah rujukan sampai minimal 10, lalu tutup dengan kalimat gap.
-- *C Metode:* alasan memilih LSTM yang langsung menjawab gap, plus data yang akan dipakai dan cara mengukur keberhasilannya.
+**Rencana paragraf supaya latar belakang lebih baik:**
+
+Latar belakang skripsi idealnya 6–8 paragraf; drafmu baru 4 paragraf.
+
+| No | Bagian | Yang dibahas | Status |
+|---|---|---|---|
+| 1 | A | konteks luas: data jumlah kendaraan atau kepadatan parkir di tingkat kota/nasional | belum ada, perlu ditulis |
+| 2 | A | kondisi kampus: kapasitas slot, jam penuh, lama mencari parkir, dan kenapa fasilitas yang ada belum cukup | sudah ada: P1–P2, perlu angka |
+| 3 | B | pendekatan sensor: metode, angka hasil, kekurangan | sudah ada: P3, baru satu kalimat |
+| 4 | B | pendekatan kamera: metode, angka hasil, kekurangan | sudah ada: P3, baru satu kalimat |
+| 5 | B | pendekatan prediksi kepadatan: metode, metrik, kekurangan | belum ada, perlu ditulis |
+| 6 | B | perbandingan antarpendekatan, ditutup kalimat gap | belum ada, perlu ditulis |
+| 7 | C | alasan memilih LSTM yang menjawab gap, data yang dipakai, dan cara mengukur keberhasilan | sudah ada: P4, alasannya perlu diperkuat |
 
 **Pertanyaan yang mungkin ditanya dosen/penguji:**
 - "Kenapa harus LSTM? Kekurangan penelitian sebelumnya apa yang kamu jawab?"
