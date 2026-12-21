@@ -37,6 +37,7 @@ Saat memilih komentar mana yang dipasang, dahulukan urutan ini. Draf yang penuh 
 | Masalah dari observasi sendiri | "Kalau belum ada rujukan, tulis bahwa ini hasil observasi/wawancara di [lokasi] pada [waktu]." |
 | Kalimat pengisi | "Kalimat pengisi, bisa dihapus. Langsung ke datanya." |
 | Kalimat pindah topik | "Kok tiba-tiba bahas [topik]? Hubungannya dengan kalimat sebelumnya apa?" |
+| Lompatan topik antarparagraf | "Kok tiba-tiba bahas [topik baru]? Paragraf sebelumnya masih tentang [topik lama]. Jembatannya mana?" |
 | Paragraf melompat | "Paragraf ini tiba-tiba muncul. Coba sambungkan, misalnya: 'Masalah [isi masalah] tersebut mendorong …'" |
 | "permasalahan tersebut" tanpa acuan | "Permasalahan yang mana? Kalimat sebelumnya belum membahas masalah." |
 | Penelitian tanpa angka | "Angka hasilnya? Akurasinya berapa, datanya berapa?" |

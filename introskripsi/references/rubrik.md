@@ -52,7 +52,7 @@ Bagian C cukup menjelaskan **metode apa yang dipakai dan kenapa**. Tujuan dan ma
 | Butir | Penuh | Sebagian | 0 |
 |---|---|---|---|
 | L1 Antarkalimat dalam paragraf | 5: tiap paragraf punya kalimat utama dan kalimat lain menjelaskannya | 2–3: ada kalimat pindah topik atau satu paragraf memuat dua gagasan | 0: sebagian besar paragraf tidak padu |
-| L2 Antarparagraf & urutan A→B→C | 5: tiap paragraf tersambung, urutan A→B→C | 2–3: ada satu-dua lompatan atau urutannya bolak-balik | 0: urutan acak |
+| L2 Antarparagraf & urutan A→B→C | 5: tiap paragraf tersambung (kalimat awal melanjutkan gagasan kalimat akhir paragraf sebelumnya), lingkup menyempit wajar, urutan A→B→C | 2–3: ada satu-dua lompatan topik (topik/objek/lokasi baru muncul tanpa pengantar) atau urutannya bolak-balik | 0: urutan acak |
 | L3 Pengulangan & bagian membingungkan | 5: tidak ada ide berulang, kalimat jelas | 2–3: ada ide berulang, kalimat >40 kata, atau makna ambigu | 0: banyak bagian sulit dipahami |
 
 Latar belakang skripsi idealnya 6–8 paragraf. Kalau kurang dari 6, sebutkan sebagai catatan di Cek Alur dan di rencana paragraf, tanpa pengurangan skor tersendiri (kekurangannya biasanya sudah terlihat di nilai A dan B).

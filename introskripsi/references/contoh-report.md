@@ -85,6 +85,14 @@ Urutan sudah A → B → C, tapi P2 sudah membahas solusi sebelum B, dan semua p
 | P2 → P3 | ⚠️ melompat | P2 sudah menyebut sensor, lalu P3 mengulang dari awal |
 | P3 → P4 | ⚠️ melompat | tidak ada gap, jadi alasan memilih LSTM tidak terlihat |
 
+Contoh lompatan topik dari draf lain (cara menulisnya di report):
+
+| Dari → ke | Kalimat akhir P(n) | Kalimat awal P(n+1) | Status |
+|---|---|---|---|
+| P2 → P3 | "Fokus penelitian ini adalah prediksi kebutuhan air tanaman dari data sensor dan cuaca." | "Kopi arabika, komoditas unggulan dataran tinggi Jawa Timur, dipilih sebagai objek karena …" | ⚠️ lompatan topik: dari irigasi berbasis sensor (umum) langsung ke kopi arabika di Jawa Timur tanpa pengantar |
+
+Contoh kalimat jembatan P2 → P3: "Kebutuhan air yang tepat sangat penting pada tanaman yang kualitas hasilnya peka terhadap kondisi lahan, salah satunya kopi arabika [rujukan]. Di Jawa Timur, [isi data luas lahan atau produksi kopi arabika] [rujukan]."
+
 - **Dalam paragraf:** di P2, kalimat ke-3 pindah topik dari keterlambatan mahasiswa ke harga sensor.
 - **Pengulangan ide:** "pentingnya parkir" muncul di P1 dan P4.
 - **Bagian membingungkan:** satu kalimat di P4 panjangnya 47 kata.

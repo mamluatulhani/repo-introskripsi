@@ -9,7 +9,8 @@ Yang dikeluarkan (teks ringkas ke layar, dan JSON lengkap bila --json diberikan)
 - sitasi di teks dan entri daftar pustaka, dicocokkan (nama depan penulis + tahun)
 - hitungan kemutakhiran rujukan (<=5 tahun, <=10 tahun, >10 tahun)
 - penanda heuristik: paragraf < 100 kata, kalimat > 40 kata, kata ganti orang,
-  kata tidak baku, frasa pengisi, kata overclaim, kandidat diksi kiasan/promosi, kalimat definisi, "-nya" di awal kalimat
+  kata tidak baku, frasa pengisi, kata overclaim, kandidat diksi kiasan/promosi,
+  serta sambungan antarparagraf (kalimat akhir vs kalimat awal paragraf berikutnya), kalimat definisi, "-nya" di awal kalimat
 
 Semua penanda hanya petunjuk awal. Keputusan akhir tetap dibuat saat membaca drafnya.
 Skrip ini tidak mengubah file apa pun.
@@ -72,6 +73,23 @@ def pecah_kalimat(teks):
 
 def jumlah_kata(teks):
     return len(re.findall(r"\S+", teks))
+
+
+UMUM = {"dengan", "untuk", "dalam", "yang", "pada", "sebagai", "tersebut", "karena", "adalah", "merupakan",
+        "dapat", "akan", "telah", "sudah", "masih", "belum", "tetapi", "namun", "sehingga", "kemudian", "selain",
+        "antara", "setelah", "sebelum", "terhadap", "secara", "menjadi", "memiliki", "terdapat", "bahwa", "hingga",
+        "lebih", "sangat", "banyak", "beberapa", "setiap", "seluruh", "berbagai", "melalui", "berdasarkan", "maupun",
+        "serta", "hanya", "juga", "penelitian", "peneliti", "hasil", "menunjukkan", "sebesar", "tahun", "mencapai",
+        "digunakan", "menggunakan", "dilakukan", "melakukan", "sedangkan", "meskipun", "demikian", "tidak"}
+
+
+def kata_isi(teks):
+    hasil = set()
+    for k in re.findall(r"[a-zA-Z][a-zA-Z\-]+", teks.lower()):
+        k = re.sub(r"(nya|lah|kah)$", "", k)
+        if len(k) >= 5 and k not in UMUM:
+            hasil.add(k)
+    return hasil
 
 
 def cari_kata(teks, daftar):
@@ -180,6 +198,22 @@ def main():
         }
         paragraf.append(info)
 
+    # sambungan antarparagraf: kalimat akhir P(n) vs kalimat awal P(n+1), dalam subbab yang sama
+    sambungan, sebelum = [], None
+    for p in paragraf:
+        if p["jenis"] == "judul":
+            sebelum = None
+            continue
+        if sebelum and sebelum["kalimat"] and p["kalimat"]:
+            akhir, awal = sebelum["kalimat"][-1]["teks"], p["kalimat"][0]["teks"]
+            sama_akhir = sorted(kata_isi(akhir) & kata_isi(awal))
+            sama_paragraf = sorted(kata_isi(sebelum["teks"]) & kata_isi(awal))
+            sambungan.append({"dari": sebelum["id"], "ke": p["id"], "kalimat_akhir": akhir, "kalimat_awal": awal,
+                              "kata_sama_dengan_kalimat_akhir": sama_akhir,
+                              "kata_sama_dengan_paragraf_sebelumnya": sama_paragraf,
+                              "perlu_dicek": not sama_akhir})
+        sebelum = p
+
     # cocokkan sitasi dengan daftar pustaka
     semua_sitasi = [s for p in paragraf if p["jenis"] == "paragraf" for s in p["sitasi"] if not s.get("angka")]
     def cocok(s, e):
@@ -212,7 +246,7 @@ def main():
                             "di_pustaka_tapi_tidak_dikutip": tidak_dikutip,
                             "sitasi_dengan_halaman": [s["teks"] for s in semua_sitasi if s["halaman"]],
                             "sitasi_angka_ieee": sum(1 for p in paragraf if p["jenis"] == "paragraf" for s in p["sitasi"] if s.get("angka"))},
-             "kemutakhiran": kemutakhiran}
+             "kemutakhiran": kemutakhiran, "sambungan_paragraf": sambungan}
 
     if a.json:
         with open(a.json, "w", encoding="utf-8") as f:
@@ -231,6 +265,12 @@ def main():
             print("  penanda:", json.dumps(tanda, ensure_ascii=False))
         if p["sitasi"]:
             print("  sitasi:", "; ".join(s["teks"] for s in p["sitasi"]))
+    print("\n## Sambungan antarparagraf (heuristik; nilai sendiri setiap pasangan)")
+    for x in sambungan:
+        tanda = "PERLU DICEK" if x["perlu_dicek"] else "ada kata yang sama"
+        print(f"  {x['dari']} -> {x['ke']}: {tanda}; kata sama dengan kalimat akhir: {x['kata_sama_dengan_kalimat_akhir'] or '-'}")
+        print(f"    akhir {x['dari']}: {x['kalimat_akhir']}")
+        print(f"    awal  {x['ke']}: {x['kalimat_awal']}")
     print("\n## Daftar pustaka terbaca:", len(pustaka), "entri")
     for e in pustaka:
         print("  -", e["teks"][:200])

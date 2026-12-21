@@ -32,7 +32,7 @@ ISI REPORT (berurutan, bahasa Indonesia)
 2. Peta A–B–C: label tiap paragraf (A, B, C, atau ?).
 3–5. Cek bagian A, B, C beserta kutipan kalimat saya.
 6. Saran perbaikan per paragraf: Asli → Yang kurang → Saran perbaikan (paragraf saya yang diperbaiki, bukan tulisan baru, dengan tanda kurung untuk data yang belum ada).
-7. Cek alur, termasuk contoh kalimat jembatan.
+7. Cek alur, termasuk contoh kalimat jembatan. WAJIB bandingkan kalimat terakhir setiap paragraf dengan kalimat pertama paragraf berikutnya. Kalau topik, objek, atau lokasi baru muncul tanpa pengantar (misalnya dari masalah global langsung ke objek lokal), tandai sebagai lompatan topik: kutip kedua kalimat, beri komentar "Kok tiba-tiba …? Hubungannya dengan paragraf sebelumnya apa?", dan beri contoh kalimat jembatan dari isi draf saya dengan tanda kurung untuk data/rujukan yang belum ada.
 8. Tabel cek rujukan: ada di daftar pustaka? ditemukan? sumber mendukung kalimat saya?
 9. Cek tabel studi literatur (atau saran membuatnya).
 10. Cek bahasa: ±10 kalimat paling bermasalah (asli → masalah → revisi). WAJIB tandai setiap diksi khas tulisan AI yang tidak cocok untuk tulisan ilmiah, beserta kata penggantinya: kiasan perang/megah ("dipersenjatai", "garda terdepan"), personifikasi (sistem/lembaga yang "mengawal", "berjuang"), kolokasi janggal (produk "diserap"), dan bahasa promosi ("kelas dunia", "mutakhir").
