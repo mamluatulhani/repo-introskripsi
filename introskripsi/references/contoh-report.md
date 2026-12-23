@@ -36,6 +36,16 @@ Latar belakang skripsi idealnya 6–8 paragraf; drafmu baru 4 paragraf. Paragraf
 
 Urutan sudah A → B → C, tapi P2 sudah membahas solusi sebelum B, dan semua paragraf kurang dari 100 kata.
 
+**Kecocokan dengan judul.** Judul: "Prediksi Ketersediaan Slot Parkir Kampus Menggunakan LSTM". Unsurnya: objek = slot parkir kampus, masalah = ketersediaan yang tidak diketahui sebelum datang, metode = LSTM, konteks = kampus. Masalah di P1–P2 (parkir penuh, mahasiswa terlambat) cocok dengan judul.
+
+| Penelitian di B | Yang dibahas | Relevansi | Alasan |
+|---|---|---|---|
+| Penulis A (2017) | sensor ultrasonik untuk deteksi slot | relevan sebagian | objeknya sama, tapi mendeteksi kondisi saat ini, bukan prediksi |
+| Penulis B (2021) | kamera untuk deteksi slot | relevan sebagian | sama seperti di atas |
+| Penulis C (2023) | LSTM untuk prediksi parkir | relevan langsung | objek dan metode sama |
+
+Contoh dari draf lain, bila tidak cocok: judul "Klasifikasi Penyakit Daun Cabai Menggunakan CNN", tetapi P1–P2 membahas harga cabai yang naik-turun dan B mengutip penelitian peramalan harga komoditas. Masalah tidak cocok dengan judul (yang dijawab judul adalah penyakit daun, bukan harga), dan penelitian peramalan harga diberi label "tidak jelas hubungannya". Komentar margin: "Judulmu tentang penyakit daun cabai, tapi masalah yang dibahas di sini harga cabai. Masalah mana yang sebenarnya mau dijawab?"
+
 ## 3. Cek Bagian A — Masalah (11/20)
 
 - **Corong (3/5):** P1 langsung masuk ke kampus tanpa konteks yang lebih luas (kota/nasional).

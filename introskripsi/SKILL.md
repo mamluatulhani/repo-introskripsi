@@ -30,6 +30,7 @@ Skill ini disusun oleh Mamluatul Hani'ah (YouTube & IG: @mamluatul.haniah), lise
 
 ### 1. Periksa input
 - Ada file .docx? Kalau mahasiswa hanya menempel teks di chat, review tetap bisa jalan (report di chat atau .docx), tapi salinan berkomentar butuh file Word, jadi minta filenya. Untuk PDF: buat report saja dan jelaskan bahwa komentar margin butuh .docx.
+- **Judul skripsi wajib diketahui.** Ambil dari file (halaman judul, baris sebelum BAB I, atau `kandidat_judul` dari `baca_docx.py`) atau dari pesan mahasiswa. Kalau judul tidak ada di file maupun di pesan, jangan menghentikan review: simpulkan **judul sementara** dari rumusan masalah atau paragraf metode (C), tulis di report sebagai "judul sementara (disimpulkan dari draf, mohon dikonfirmasi)", dan minta mahasiswa menyebut judul sebenarnya di akhir ringkasan chat. Kecocokan masalah dan penelitian terdahulu dinilai terhadap judul itu.
 - Tabel studi literatur (.xlsx/.docx) bersifat **opsional**. Pakai kalau dilampirkan.
 - Ingatkan sekali secara singkat: jangan unggah data pribadi atau data rahasia instansi.
 
@@ -47,12 +48,18 @@ Baca `references/rubrik.md` (kriteria & skor) dan `references/pola-komentar.md` 
 - Beri label tiap paragraf: A (masalah), B (penelitian terdahulu), C (metode yang dipakai & alasannya), atau "?".
 - Nilai tiap butir rubrik dan catat alasannya beserta kutipan kalimatnya. Skor total adalah jumlah butir, dan statusnya mengikuti rubrik.
 - **Cek rujukan online** kalau ada alat pencarian web: cari judul atau DOI tiap entri (Crossref, Google Scholar, situs penerbit). Kalau abstraknya terbaca, cek apakah sumber itu benar-benar mendukung kalimat mahasiswa. Tanpa internet, semua entri diberi ❔ dan pengecekan sitasi ↔ daftar pustaka tetap dilakukan.
+- **Cek kecocokan judul–masalah–penelitian terdahulu (wajib).**
+  1. Uraikan judul menjadi unsur: objek/kasus, masalah/variabel, metode, dan lokasi/konteks.
+  2. *Kecocokan masalah:* apakah masalah di bagian A adalah masalah yang dijawab judul? Tandai kalau masalahnya tentang X tetapi judulnya tentang Y, atau kalau unsur judul (objek, variabel, lokasi) tidak pernah dibahas di A.
+  3. *Kecocokan penelitian terdahulu:* beri label setiap penelitian yang dikutip di B: **relevan langsung** (objek, metode, atau masalahnya sama dengan judul), **relevan sebagian** (hanya satu unsur yang dekat, misalnya metodenya sama tetapi objeknya jauh, dan draf menjelaskan kaitannya), atau **tidak jelas hubungannya**. Dasarkan pada kalimat di draf dan abstrak sumber yang benar-benar terbaca, bukan ingatan. Kalau abstrak tidak terbaca, nilai dari kalimat draf saja dan katakan begitu.
+  4. Penelitian "tidak jelas hubungannya" diberi komentar margin. Kalau mayoritas penelitian di B tidak relevan langsung, atau masalah di A tidak cocok dengan judul, jadikan salah satu dari 3 prioritas perbaikan.
+  5. Hasilnya masuk ke A4 (masalah spesifik) dan B1/B4 (sintesis dan gap). Bobot tidak berubah.
 - Kalau ada tabel literatur, cocokkan angka di bagian B dengan tabel, kalimat gap dengan kolom keterbatasan, dan catat penelitian di tabel yang belum dipakai.
 
 ### 4. Tulis report (.docx)
 Ikuti struktur dan nada `references/contoh-report.md`, dengan 13 bagian berurutan:
 1. Ringkasan (skor, status, satu kalimat alasan, tabel skor per bagian)
-2. Peta A–B–C
+2. Peta A–B–C dan kecocokan dengan judul (unsur judul; apakah masalah di A cocok dengan judul; tabel relevansi tiap penelitian di B: penelitian, yang dibahas, label relevansi, alasan)
 3. Cek Bagian A
 4. Cek Bagian B (sintesis vs daftar nama, angka, keterbatasan/perbandingan, gap, kemutakhiran, arah pencarian literatur berupa kata kunci dan basis data, bukan judul paper)
 5. Cek Bagian C

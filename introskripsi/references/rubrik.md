@@ -2,6 +2,8 @@
 
 Baca file ini sebelum memberi skor. Setiap butir punya tiga patokan: **penuh**, **sebagian**, dan **0**. Patokan itu adalah titik acuan, bukan satu-satunya nilai yang boleh dipakai. Nilai di antaranya boleh diberikan kalau kondisinya memang di antara dua patokan, misalnya 4 dari 5 untuk butir yang hampir penuh dengan satu kekurangan kecil. Tulis alasannya. Skor bagian adalah jumlah butirnya. Dengan cara ini skor bisa dijelaskan dan tidak berubah jauh kalau review diulang (target: selisih paling banyak ±5).
 
+Semua bagian dinilai terhadap **judul skripsi**. Masalah di A harus masalah yang dijawab judul, dan penelitian terdahulu di B harus berhubungan dengan unsur judul (objek, masalah, metode, atau konteks). Masalah yang tidak cocok dengan judul membuat A4 paling tinggi "sebagian". Penelitian yang tidak jelas hubungannya dengan judul tidak dihitung sebagai sintesis (B1) dan tidak boleh menjadi dasar kalimat gap (B4).
+
 Kalau suatu bagian memang tidak ada di draf (misalnya tidak ada penelitian terdahulu sama sekali), beri 0 untuk butir-butir bagian itu dan katakan terus terang di report.
 
 ## Gambaran latar belakang yang baik

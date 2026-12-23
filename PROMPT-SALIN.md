@@ -29,7 +29,7 @@ Status: ≥80 Siap dibawa bimbingan, 60–79 Revisi kecil, <60 Revisi besar.
 
 ISI REPORT (berurutan, bahasa Indonesia)
 1. Ringkasan: skor, status, satu kalimat alasan, tabel skor per bagian, dan kalimat "Latar belakang skripsi idealnya 6–8 paragraf; drafmu baru N paragraf."
-2. Peta A–B–C: label tiap paragraf (A, B, C, atau ?).
+2. Peta A–B–C: label tiap paragraf (A, B, C, atau ?), lalu cek kecocokan dengan judul skripsi (kalau judul tidak ada di file, simpulkan judul sementara dari rumusan masalah atau paragraf metode, sebutkan bahwa itu judul sementara, dan minta saya mengonfirmasi). Uraikan judul menjadi objek, masalah, metode, dan lokasi. Apakah masalah di A memang masalah yang dijawab judul? Beri label setiap penelitian di B: relevan langsung, relevan sebagian, atau tidak jelas hubungannya, berdasarkan isi draf/abstrak yang benar-benar terbaca, dalam bentuk tabel. Masalah yang tidak cocok dengan judul atau penelitian yang mayoritas tidak relevan dijadikan prioritas perbaikan.
 3–5. Cek bagian A, B, C beserta kutipan kalimat saya.
 6. Saran perbaikan per paragraf: Asli → Yang kurang → Saran perbaikan (paragraf saya yang diperbaiki, bukan tulisan baru, dengan tanda kurung untuk data yang belum ada).
 7. Cek alur, termasuk contoh kalimat jembatan. WAJIB bandingkan kalimat terakhir setiap paragraf dengan kalimat pertama paragraf berikutnya. Kalau topik, objek, atau lokasi baru muncul tanpa pengantar (misalnya dari masalah global langsung ke objek lokal), tandai sebagai lompatan topik: kutip kedua kalimat, beri komentar "Kok tiba-tiba …? Hubungannya dengan paragraf sebelumnya apa?", dan beri contoh kalimat jembatan dari isi draf saya dengan tanda kurung untuk data/rujukan yang belum ada.

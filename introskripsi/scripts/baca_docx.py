@@ -172,7 +172,7 @@ def main():
             else:
                 pustaka.append(entri_pustaka(teks))
                 continue
-        judul = gaya.lower().startswith(("heading", "judul", "title")) or (jumlah_kata(teks) <= 8 and not teks.endswith("."))
+        judul = gaya.lower().startswith(("heading", "judul", "title")) or (jumlah_kata(teks) <= 8 and not teks.endswith(".")) or (teks.isupper() and not teks.endswith("."))
         if judul:
             paragraf.append({"jenis": "judul", "indeks_docx": i, "teks": teks, "gaya": gaya})
             continue
@@ -241,7 +241,18 @@ def main():
         kemutakhiran["persen_lima_tahun"] = round(100 * kemutakhiran["lima_tahun"] / n, 1)
         kemutakhiran["persen_sepuluh_tahun"] = round(100 * kemutakhiran["sepuluh_tahun"] / n, 1)
 
-    hasil = {"file": a.file, "paragraf": paragraf, "daftar_pustaka": pustaka,
+    # kandidat judul skripsi: teks sebelum "BAB I"/"PENDAHULUAN"/"Latar Belakang", atau properti judul dokumen
+    kandidat_judul = []
+    for p in paragraf:
+        t = p["teks"]
+        if re.match(r"^(bab\s+[i1]\b|pendahuluan|1\.?1?\s*latar belakang|latar belakang)", t, re.I):
+            break
+        if 4 <= jumlah_kata(t) <= 40 and not re.search(r"(program studi|jurusan|fakultas|universitas|politeknik|nim|disusun oleh|oleh:|tahun|skripsi|proposal|tugas akhir)", t, re.I):
+            kandidat_judul.append(t)
+    if d.core_properties.title:
+        kandidat_judul.append(d.core_properties.title)
+
+    hasil = {"file": a.file, "kandidat_judul": kandidat_judul, "paragraf": paragraf, "daftar_pustaka": pustaka,
              "cek_sitasi": {"tanpa_daftar_pustaka": tanpa_pustaka, "tahun_berbeda": beda_tahun,
                             "di_pustaka_tapi_tidak_dikutip": tidak_dikutip,
                             "sitasi_dengan_halaman": [s["teks"] for s in semua_sitasi if s["halaman"]],
@@ -254,6 +265,7 @@ def main():
 
     # ringkasan ke layar
     print(f"# {a.file}")
+    print("Kandidat judul skripsi:", kandidat_judul or "tidak ditemukan; minta mahasiswa menyebut judulnya")
     for p in paragraf:
         if p["jenis"] == "judul":
             print(f"\n## [judul, indeks {p['indeks_docx']}] {p['teks']}")
